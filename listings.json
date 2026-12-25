@@ -1,0 +1,31 @@
+[
+ {
+  "type": "Apartamento T2+1",
+  "place": "Cedofeita, Porto",
+  "price": "400.000 €",
+  "url": "https://www.zome.pt/pt/apartamento-t2_1-porto-porto-cedofeita_santo_ildefonso_se_miragaia_sao_nicolau_e_vitoria-ZMPT589521",
+  "img": "https://images.zome.pt/listings/mres/2/0/2/6/0/5/1/8/1/4/0/6/2/5/19_20260601105748.jpg"
+ },
+ {
+  "type": "Apartamento T3",
+  "place": "Águas Santas, Maia",
+  "price": "454.000 €",
+  "from": true,
+  "url": "https://www.zome.pt/pt/EMPT194606",
+  "img": "https://images.zome.pt/venture/groups/logos/mres/2/0/2/4/0/7/2/4/imagemde131023as12401_20240724131516.jpg"
+ },
+ {
+  "type": "Prédio T6",
+  "place": "Cedofeita, Porto",
+  "price": "849.000 €",
+  "url": "https://www.zome.pt/pt/predio-t6-porto-porto-cedofeita_santo_ildefonso_se_miragaia_sao_nicolau_e_vitoria-ZMPT569077",
+  "img": "https://images.zome.pt/listings/mres/2/0/2/4/0/7/1/9/1/3/5/0/4/4/apartamentot3duplex2portoeduardo10_20240726143230.jpg"
+ },
+ {
+  "type": "Comércio",
+  "place": "Cedofeita, Porto",
+  "price": "58.000 €",
+  "url": "https://www.zome.pt/pt/comercio-porto-porto-cedofeita_santo_ildefonso_se_miragaia_sao_nicolau_e_vitoria-ZMPT575525",
+  "img": "https://images.zome.pt/listings/mres/2/0/2/5/0/3/2/1/1/8/3/2/5/0/trespass2rpizzaria25_20250321223821.jpg"
+ }
+]
